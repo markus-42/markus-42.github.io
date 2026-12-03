@@ -15,6 +15,9 @@
                     {% assign clean_title = item.title | replace_first: '&bull;&nbsp;&nbsp;', '' | replace_first: '&bull; ', '' | replace_first: '• ', '' %}
                     <div class="my-1 news-bullet-item">
                         {{ clean_title }}
+                        {% if item.image %}
+                        <img class="news-bullet-image" src="{{ item.image | relative_url }}" alt="{{ item.image_alt | default: '' | escape }}">
+                        {% endif %}
                         <!-- Show month and day on the right side -->
                         <!-- <div class="ml-auto mt-auto text-muted no-break"><i>{{ item.date | date: "%b %d" }}</i></div> -->
                     </div>

@@ -336,6 +336,14 @@ h1, h2, h3, h4, h5, h6,
     color: inherit;
 }
 
+.news-bullet-image {
+    display: block;
+    margin: 0.45rem 0 0.2rem;
+    max-width: min(100%, 360px);
+    height: auto;
+    border-radius: 6px;
+}
+
 @media (max-width: 767.98px) {
     .homepage-card {
         margin: 0.6rem 0 0.9rem;
